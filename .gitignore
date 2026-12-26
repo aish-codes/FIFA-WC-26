@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Photobook script working files
+_upscaled/
+*.log
+
+# Python
+__pycache__/
+*.pyc
